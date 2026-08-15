@@ -1,0 +1,2 @@
+# -A-web-based-application-managing-to-calculating-and-analyzing-CT-mark-
+Managing and analysing Continuous Test (CT) results manually can be time-consuming and error-prone. Teachers often need to calculate marks, percentages, grades, class averages, rankings, and student performance manually. The CT Result Analysis Website provides a centralized web-based platform that automates result calculation and analysis. I
