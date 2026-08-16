@@ -197,3 +197,10 @@ Charts and graphs provide an easy-to-understand visual representation of student
 Teachers and administrators can generate structured result reports for academic records, review, and documentation.
 8. Centralized Result Management
 Student, subject, class, and CT result information can be maintained in one centralized system, making result management more organized and accessible.
+
+
+TEAM MEMBERS NAME
+-Abhayash singh(leader).
+-Jhonson lahre.
+-Manisha kumari.
+-Dhanvi shah.
