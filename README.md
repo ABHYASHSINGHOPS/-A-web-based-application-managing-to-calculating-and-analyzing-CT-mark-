@@ -200,7 +200,7 @@ Student, subject, class, and CT result information can be maintained in one cent
 
 _________
 6.TEAM MEMBERS NAME
-•Abhyash Singh 
+•Abhyash Singh(LEADER)
 •Jhonson lahre
 •Dhanvi shah
 •Manisha kumari
