@@ -198,9 +198,11 @@ Teachers and administrators can generate structured result reports for academic 
 8. Centralized Result Management
 Student, subject, class, and CT result information can be maintained in one centralized system, making result management more organized and accessible.
 
-_________
+----
+
 6.TEAM MEMBERS NAME
-•Abhyash Singh(LEADER)
-•Jhonson lahre
-•Dhanvi shah
-•Manisha kumari
+
+1.Abhyash Singh(LEADER)
+2.Jhonson lahre
+3.Dhanvi shah
+4.Manisha kumari
