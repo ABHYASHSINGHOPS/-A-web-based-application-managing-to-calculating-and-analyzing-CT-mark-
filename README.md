@@ -202,7 +202,7 @@ Student, subject, class, and CT result information can be maintained in one cent
 
 6.TEAM MEMBERS NAME
 
-1.ABHYASH SINGH(LEADER).
-2.JHONSON LAHRE.
-3.DHANVI SHAH.
-4.MANISHA KUMARI.
+-1.ABHYASH SINGH(LEADER).
+-2.JHONSON LAHRE.
+-3.DHANVI SHAH.
+-4.MANISHA KUMARI.
